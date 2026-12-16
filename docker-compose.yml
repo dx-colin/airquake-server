@@ -186,6 +186,7 @@ services:
       - traefik_web
     volumes:
       - ./nexquake/landing/index.html:/usr/share/nginx/html/index.html:ro
+      - ./nexquake/landing/server-tokens.conf:/etc/nginx/conf.d/server-tokens.conf:ro
     labels:
       - traefik.enable=true
       - traefik.docker.network=traefik_web
